@@ -1,0 +1,123 @@
+.basket {
+  background: white;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 350px;
+  padding: 10px 20px;
+  overflow: auto;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--geist-mono);
+  padding-bottom: 10px;
+  border-bottom: 2px solid #bcadad;
+}
+
+.orders {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 10px 0;
+  margin: 20px 0;
+}
+
+.order {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.order:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.heading h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  font-family: var(--geist);
+}
+
+.bottomSide {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.amount {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.amount button {
+  width: 25px;
+  height: 25px;
+  border: none;
+  border-radius: 8px;
+  background: #e7f0ff;
+  font-size: 18px;
+  color: #1677ff;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.amount button:hover {
+  background: #d6e7ff;
+}
+
+.amount button:active {
+  transform: scale(0.92);
+}
+
+.price p {
+  margin: 0;
+  font-weight: 500;
+  color: #555;
+  font-family: var(--geist);
+}
+
+.total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding: 16px 20px;
+  background: #f5f8ff;
+  border-radius: 14px;
+  font-family: var(--geist);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.total p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
